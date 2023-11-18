@@ -384,7 +384,7 @@ Content-Type: application/json
 ### URL
 
 ```http request
-GET posts/:id/like/:type
+GET /posts/:id/like/:type
 ```
 
 ### Path Variables
@@ -416,7 +416,7 @@ Content-Type: application/json
 ### URL
 
 ```
-PATCH posts/{id}/share/{type}
+PATCH /posts/:id/share/:type
 ```
 
 ### Path Variables
