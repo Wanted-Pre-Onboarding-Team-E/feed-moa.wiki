@@ -415,7 +415,7 @@ Content-Type: application/json
 
 ### URL
 
-```
+```http request
 PATCH /posts/:id/share/:type
 ```
 
