@@ -194,7 +194,7 @@ POST /auth/approve
 HTTP/1.1 200 OK
 Content-Type: application/json
 {
-  "message": "가입 승인되었습니다.",
+  "message": "가입 승인 성공",
   "data": {
       "username": "test21"
   }
