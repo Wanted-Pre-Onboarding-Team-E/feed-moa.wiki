@@ -86,7 +86,7 @@ POST /auth/register
 HTTP/1.1 201 Created
 Content-Type: application/json
 {
-  "message": "가입요청이 완료되었습니다.",
+  "message": "회원가입 및 가입 요청 성공",
   "data": {
     "authCode": "123456"
   }
@@ -304,7 +304,7 @@ HTTP/1.1 200 OK
 Set-Cookie: accessToken={JWT_TOKEN}
 Content-Type: application/json
 {
-  "message": "게시물 목록 조회에 성공하였습니다.",
+  "message": "게시물 목록 조회 성공",
   "data": [{
     "id": 2,
     "type": "Facebook",
@@ -336,7 +336,7 @@ HTTP/1.1 200 OK
 Set-Cookie: accessToken={JWT_TOKEN}
 Content-Type: application/json
 {
-  "success": true,
+  "message": "게시물 조회 및 조회수 증가 성공",
   "data": {
     "id": 1,
     "type": "threads",
@@ -401,7 +401,7 @@ HTTP/1.1 200 OK
 Set-Cookie: accessToken={JWT_TOKEN}
 Content-Type: application/json
 {
-  "message": "게시물 좋아요에 성공하였습니다.",
+  "message": "게시물 좋아요 성공",
   "data": {
     "id": 1,
     "type": "threads"
@@ -433,7 +433,7 @@ HTTP/1.1 200 OK
 Set-Cookie: accessToken={JWT_TOKEN}
 Content-Type: application/json
 {
-  "message": "게시물 공유에 성공하였습니다.",
+  "message": "게시물 공유 성공",
   "data": {
     "id": 1,
     "type": "threads"
