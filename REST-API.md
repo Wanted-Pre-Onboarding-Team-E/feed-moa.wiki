@@ -494,7 +494,7 @@ HTTP/1.1 200 OK
 Set-Cookie: accessToken={JWT_TOKEN}
 Content-Type: application/json
 {
-  message: 일자별 통계 조회에 성공하였습니다.,
+  message: "일자별 통계 조회 성공",
   data: {
     '2023-09-02': 0,
     '2023-09-03': 0,
@@ -508,7 +508,7 @@ HTTP/1.1 200 OK
 Set-Cookie: accessToken={JWT_TOKEN}
 Content-Type: application/json
 {
-  message: 시간별 통계 조회에 성공하였습니다.,
+  message: "시간별 통계 조회 성공",
   data: '2023-10-25': {
     '1': 0,
     '2': 0,
